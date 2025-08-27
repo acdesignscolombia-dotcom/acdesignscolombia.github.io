@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creativo Caribe - [Nombre de la página]</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .form-contacto {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.07);
+}
+
+.form-contacto label {
+  font-weight: bold;
+  color: #4A041B;
+}
+
+.input-corto {
+  width: 80%;
+  min-width: 220px;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  padding: 10px; /* Bajo y cómodo */
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form-contacto textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  resize: vertical;
+  width: 100%;
+  min-width: 220px;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.form-contacto button {
+  width: 33%;
+  margin: 20px auto 0 auto;
+  padding: 10px 0;
+  font-size: 1em;
+  border-radius: 8px;
+  background: #F59B15;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.3s;
+}
+
+.form-contacto button:hover {
+  background: #4A041B;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="nav" class="nav">
+      <ul>
+        <li><a href="Index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="contenido">
+      <main>
+  <div class="contenido">
+    <h1>Contacto</h1>
+    <form class="form-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required class="input-corto">
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required class="input-corto">
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</main>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer">
+      <p>© 2025 Creativo Caribe.</p>
+      <p>Todos los derechos reservados.</p>
+      <div class="footer-redes">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

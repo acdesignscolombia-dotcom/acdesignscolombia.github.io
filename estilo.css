@@ -1,0 +1,254 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fuente principal */
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+/* Header y menú */
+header {
+  background: #4A041B;
+  color: white;
+  padding: 10px 0;
+  position: relative;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 2em;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background: #4A041B;
+  border-radius: 10px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 15px 30px;
+  border-radius: 10px;
+  display: block;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+  background: white;
+  color: #4A041B;
+}
+
+/* Menú hamburguesa solo en pantallas pequeñas */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  nav ul {
+    flex-direction: column;
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #4A041B;
+    z-index: 100;
+  }
+  nav ul.active {
+    display: flex;
+  }
+  nav ul li {
+    margin: 0;
+    border-bottom: 1px solid #fff2;
+    text-align: center;
+  }
+  nav ul li a {
+    padding: 20px;
+  }
+}
+
+/* Contenido principal */
+main {
+  max-width: 968px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.articulo img {
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto 30px auto;
+}
+
+.servicio {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: #F59B15;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.servicio-img {
+  width: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: auto;
+  margin-left: auto;
+}
+
+.servicio h5, .servicio p {
+  color: white;
+  text-align: left;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+
+@media (max-width: 900px) {
+  main {
+    max-width: 98vw;
+    padding: 10px;
+  }
+  .servicio {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .servicio-img {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 1em;
+  }
+}
+
+/* Footer */
+.footer {
+  background: #4A041B;
+  color: white;
+  text-align: left;
+  padding: 30px 0;
+  font-size: 1em;
+  position: relative;
+  width: 100%;
+  margin-top: 40px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.footer p {
+  margin: 0;
+  text-align: left;
+  letter-spacing: 1px;
+  padding-left: 30px;
+  transition: color 0.3s;
+}
+
+.footer-redes {
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  display: flex;
+  gap: 18px;
+}
+
+.footer-redes a {
+  color: white;
+  font-size: 1.6em;
+  transition: background 0.3s, color 0.3s;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.footer-redes a:hover {
+  background: white;
+  color: #888;
+}
+
+/* Al pasar sobre los iconos, los textos del footer se ven gris */
+.footer-redes a:hover ~ p,
+.footer-redes a:hover ~ .footer p,
+.footer-redes a:hover ~ footer p {
+  color: #888 !important;
+}
+.footer:hover p {
+  color: #888 !important;
+}
+
+/* Footer responsive */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  nav ul {
+    flex-direction: column;
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #4A041B;
+    z-index: 100;
+  }
+  nav ul.active {
+    display: flex;
+  }
+  nav ul li {
+    margin: 0;
+    border-bottom: 1px solid #fff2;
+    text-align: center;
+  }
+  nav ul li a {
+    padding: 20px;
+    color: white !important;
+  }
+}
+/* Estilos para el banner */
+.banner {
+  width: 100%;
+  max-height: 300px; /* Puedes ajustar esta altura */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0; /* Color de fondo opcional */
+  margin-bottom: 20px;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover; /* Ajusta cómo se muestra el GIF */
+}
